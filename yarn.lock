@@ -1249,10 +1249,10 @@
     wordwrap "^1.0.0"
     wrap-ansi "^7.0.0"
 
-"@oclif/core@^5.1.13", "@oclif/core@^5.1.15":
-  version "5.1.17"
-  resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.17.tgz#0adf294475ac7587d6ee26cd42215771abb731f4"
-  integrity sha512-1uljF/F9RWNe1ZM+KKTUzIGmLmfhrfMFw39ZV6OFKKGRIil9HavTlbknhyOw63lGWxdwgEnlcVJlJqF/g9CJ0Q==
+"@oclif/core@^5.1.15", "@oclif/core@^5.1.17":
+  version "5.1.18"
+  resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.18.tgz#808caf87e5d8feacf4aa239351ef6a1cd5031c35"
+  integrity sha512-+xOC24L+EkmOD6dag7+8YVwg3gBZMLwGfy5AvUB8u3tCyAy1y4oeg0xRczAHbNHeLdGLhmQNnDX5oBP6a7UHKg==
   dependencies:
     ansi-escapes "^4.3.2"
     ansis "^3.17.0"
@@ -1297,12 +1297,12 @@
     ansis "^3.17.0"
     fast-levenshtein "^3.0.0"
 
-"@oclif/plugin-plugins@^7.0.20":
-  version "7.0.20"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-plugins/-/plugin-plugins-7.0.20.tgz#f145091e9c549f1563c3c16ba61af9def0cda60d"
-  integrity sha512-dJfR++8jGDLfRNwAoofBRICbxdMxvjntsI5aG9TxEXuxHCuX6GgjmdROg7n3JAS9vfRjAH4bVh2koGu6oBUNhQ==
+"@oclif/plugin-plugins@^7.0.21":
+  version "7.0.21"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-plugins/-/plugin-plugins-7.0.21.tgz#2692a6c68b1e7fca37db3bc32b00f81de43dcba8"
+  integrity sha512-8JsN2mq82p5W95ba39wpylvL8wSsroy7CqGWF5yOlgALRmlOc4zvRFwXoVYJZxQDz+nDB80oHicTp8WRo45ujw==
   dependencies:
-    "@oclif/core" "^5.1.13"
+    "@oclif/core" "^5.1.17"
     ansis "^3.17.0"
     debug "^4.4.0"
     npm "^11.21.3"
