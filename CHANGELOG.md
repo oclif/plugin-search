@@ -1,3 +1,9 @@
+## [2.0.17](https://github.com/oclif/plugin-search/compare/2.0.16...2.0.17) (2026-12-22)
+
+### Bug Fixes
+
+- **deps:** bump http-cache-semantics from 4.1.1 to 4.3.0 ([#921](https://github.com/oclif/plugin-search/issues/921)) ([d3bfeb9](https://github.com/oclif/plugin-search/commit/d3bfeb917560758442864c56f8117571e169f8ba))
+
 ## [2.0.16](https://github.com/oclif/plugin-search/compare/2.0.15...2.0.16) (2026-12-06)
 
 ### Bug Fixes
